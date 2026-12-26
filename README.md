@@ -31,6 +31,29 @@ Lume 是一款面向中文用户的 Android 播放器，把国内用户真正高
 - **QQ 交流群：** `1136110852` · [点击加入群聊](https://qun.qq.com/universal-share/share?ac=1&authKey=Rimy%2F1xJgJhsaQt3w321gY0brwoFpHXXX2JgrMZhFDxyqXeBmphADjkN%2B6E6SulN&busi_data=eyJncm91cENvZGUiOiIxMTM2MTEwODUyIiwidG9rZW4iOiJuUGJpS0hjWnRSN09ORWNxcTZqekpROVV1Y25MS0ZXRTY4V1dQTEg0RDlIcUt5QjB0OHVtdzg5THJQTlNJRHRDIiwidWluIjoiMTgwODc4Mjg2MyJ9&data=4DdHasx5x-pdrjca8r41ScA7il7TZlhBS2fQJvpawd9r_XeDawtICMbmPbYHm2lWeppL5eftewQADLR6zY73WQ&svctype=4&tempid=h5_group_info)
 - **TG 群：** [https://t.me/Lumechanel](https://t.me/Lumechanel)
 
+## 界面预览
+
+<div align="center">
+  <img src="assets/screenshot-hills.webp" alt="Lume Hills 布局" width="100%">
+  <br>
+  <sub><strong>Hills 布局</strong>：进度条在上方，播放与快捷按钮排在下方，底部栏更整齐。</sub>
+</div>
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/screenshot-quark.webp" alt="Lume 夸克网盘与媒体库" width="290">
+      <br>
+      <sub><strong>夸克网盘</strong>：文件夹海报与 WeTrakr 角标</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/screenshot-offline-models.webp" alt="Lume 端侧离线语音模型" width="290">
+      <br>
+      <sub><strong>离线语音模型</strong>：SenseVoice、X-ASR 与日语模型按需下载</sub>
+    </td>
+  </tr>
+</table>
+
 ## 一眼看懂
 
 | 模块 | 你能得到什么 |
