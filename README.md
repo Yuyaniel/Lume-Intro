@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/icon.png" width="104" alt="Lume 应用图标">
+  <img src="https://cdn.jsdelivr.net/gh/Yuyaniel/Lume-Intro@main/assets/icon.png" width="104" alt="Lume 应用图标">
   <h1>Lume</h1>
   <p><strong>把想看的，看得更顺。</strong></p>
   <p>把夸克网盘、媒体库、离线字幕、弹幕和多端互联，装进一个播放器。</p>
@@ -34,7 +34,7 @@ Lume 是一款面向中文用户的 Android 播放器，把国内用户真正高
 ## 界面预览
 
 <div align="center">
-  <img src="assets/screenshot-new-layout.webp" alt="Lume 新版布局" width="100%">
+  <img src="https://cdn.jsdelivr.net/gh/Yuyaniel/Lume-Intro@main/assets/screenshot-new-layout.webp" alt="Lume 新版布局" width="100%">
   <br>
   <sub><strong>新版布局</strong>：进度条在上方，播放与快捷按钮排在下方，底部栏更整齐。</sub>
 </div>
@@ -42,12 +42,12 @@ Lume 是一款面向中文用户的 Android 播放器，把国内用户真正高
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="assets/screenshot-quark.webp" alt="Lume 夸克网盘与媒体库" width="290">
+      <img src="https://cdn.jsdelivr.net/gh/Yuyaniel/Lume-Intro@main/assets/screenshot-quark.webp" alt="Lume 夸克网盘与媒体库" width="290">
       <br>
       <sub><strong>夸克网盘</strong>：文件夹海报与 WeTrakr 角标</sub>
     </td>
     <td align="center" width="50%">
-      <img src="assets/screenshot-offline-models.webp" alt="Lume 端侧离线语音模型" width="290">
+      <img src="https://cdn.jsdelivr.net/gh/Yuyaniel/Lume-Intro@main/assets/screenshot-offline-models.webp" alt="Lume 端侧离线语音模型" width="290">
       <br>
       <sub><strong>离线语音模型</strong>：SenseVoice、X-ASR 与日语模型按需下载</sub>
     </td>
