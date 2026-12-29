@@ -9,6 +9,9 @@
     <img alt="Type" src="https://img.shields.io/badge/Type-Intro%20Repo-6FD5FF?style=flat-square">
   </p>
   <p>
+    <a href="https://github.com/Yuyaniel/Lume-Intro/releases/latest">
+      <img alt="下载 Lume" src="https://img.shields.io/badge/Releases-下载%20APK-7C6CF6?style=flat-square&logo=github&logoColor=white">
+    </a>
     <a href="https://qun.qq.com/universal-share/share?ac=1&amp;authKey=Rimy%2F1xJgJhsaQt3w321gY0brwoFpHXXX2JgrMZhFDxyqXeBmphADjkN%2B6E6SulN&amp;busi_data=eyJncm91cENvZGUiOiIxMTM2MTEwODUyIiwidG9rZW4iOiJuUGJpS0hjWnRSN09ORWNxcTZqekpROVV1Y25MS0ZXRTY4V1dQTEg0RDlIcUt5QjB0OHVtdzg5THJQTlNJRHRDIiwidWluIjoiMTgwODc4Mjg2MyJ9&amp;data=4DdHasx5x-pdrjca8r41ScA7il7TZlhBS2fQJvpawd9r_XeDawtICMbmPbYHm2lWeppL5eftewQADLR6zY73WQ&amp;svctype=4&amp;tempid=h5_group_info">
       <img alt="QQ 交流群 1136110852" src="https://img.shields.io/badge/QQ%20%E4%BA%A4%E6%B5%81%E7%BE%A4-1136110852-7C6CF6?style=flat-square&logo=tencentqq&logoColor=white">
     </a>
@@ -25,6 +28,8 @@ Lume 是一款面向中文用户的 Android 播放器，把国内用户真正高
 从找片、整理海报，到字幕、弹幕、投屏和配置迁移，尽量在一个应用里完成，不用为了看一部片子先折腾五个工具。
 
 ## 获取地址
+
+- **安装包下载：** [GitHub Releases](https://github.com/Yuyaniel/Lume-Intro/releases/latest)
 
 安装包获取与使用交流，欢迎加入：
 
@@ -59,12 +64,13 @@ Lume 是一款面向中文用户的 Android 播放器，把国内用户真正高
 | 模块 | 你能得到什么 |
 | --- | --- |
 | **夸克网盘** | 网页登录后直接浏览、原画播放；支持并发分段下载、断点续传与 Cookie 加密导入导出 |
+| **Emby / Jellyfin** | 连接 Emby 或 Jellyfin 媒体服务器浏览媒体库并播放，支持 STRM 文件播放 |
 | **媒体库与 WeTrakr** | TMDB / OMDb / Fanart.tv / TheTVDB 多源刮削、文件夹海报、批量重命名，以及与 WeTrakr 同步观影记录 |
-| **在线字幕** | SubHub 聚合搜索，并加入迅雷字幕源；免 API Key，按片名或剧集季集号检索，选中即下载 |
+| **在线字幕** | SubHub 聚合搜索，并加入迅雷字幕源；支持提取内挂字幕与隐藏日文字幕，免 API Key，按片名或剧集季集号检索，选中即下载 |
 | **离线字幕与翻译** | 端侧语音模型生成原语言字幕与实时字幕，支持离线 / 在线翻译、术语表、断点续跑与缓存管理 |
-| **弹幕** | 自动匹配在线弹幕，支持本地 XML / JSON、播放器内搜索，以及行数、字号、彩色、粗体、防重叠设置 |
+| **弹幕** | 自动匹配在线弹幕，支持本地 XML / JSON、播放器内搜索、帧率提示，以及行数、字号、彩色、粗体、防重叠设置 |
 | **多端互联** | DLNA 发送与接收、夸克网盘中转投屏、局域网配置同步、WebDAV 备份与还原 |
-| **界面与进阶** | 新版 / PiliPlus 布局、默认渐变主题、固定右侧面板、CatTV 媒体徽章包、MPV 配置接管、平板导航与可筛选日志 |
+| **界面与进阶** | 新版 / PiliPlus 布局、默认渐变主题、最大缓存上限与自动清理、固定右侧面板、CatTV 媒体徽章包、MPV 配置接管、平板导航与可筛选日志 |
 
 ## 功能详解
 
@@ -85,6 +91,8 @@ Lume 原生接入夸克网盘，不需要额外部署 WebDAV 或中转服务。�
 - **文件夹封面与整理：** 自动显示文件夹海报，支持批量重命名整理媒体文件。
 - **自动刮削：** 支持手动触发，也可设置自动刮削间隔，并可限制仅在 Wi-Fi 下执行。
 - **WeTrakr 观影同步：** 连接 WeTrakr 后，电影或剧集达到设定观看比例才自动添加一次观影记录；拖动进度不计入，先匹配 TMDB 再验证，减少误匹配和请求次数。
+- **Emby / Jellyfin：** 可直接添加 Emby 或 Jellyfin 服务器，在应用内浏览媒体库、查看详情并播放，也可在底部导航显示媒体库入口。
+- **STRM 播放：** 支持读取 `.strm` 文件并播放其中指向的媒体地址。
 
 ### 03 · 在线字幕：SubHub 聚合 + 迅雷字幕
 
@@ -93,7 +101,8 @@ Lume 原生接入夸克网盘，不需要额外部署 WebDAV 或中转服务。�
 - **SubHub 聚合搜索：** 统一检索多个字幕来源，可按需选择启用的来源、字幕语言，并查看来源状态。
 - **迅雷字幕在线搜索：** 聚合源中加入迅雷字幕，使用公开接口，免 API Key；电影按片名搜索，剧集自动带上 `SxxExx` 季集号。
 - **下载即用：** 搜索结果直接对应字幕文件，支持常见字幕格式与压缩包，选中后自动加载。
-- **同目录字幕：** 视频同目录下的字幕可自动匹配并记住手动选择，异名字幕也支持（WebDAV 连接除外）。
+- **同目录字幕：** 视频同目录下的字幕可自动匹配并记住手动选择，异名字幕也支持（WebDAV 连接除外）；网络字幕会记住上次使用的目录，并保留主副字幕的选择状态。
+- **内挂字幕与过滤：** 可提取视频内挂的文本字幕；开启「隐藏日文字幕」后会自动隐藏双语字幕中的日文行、保留中文行。
 
 ### 04 · 离线字幕与翻译：设备上也能生成字幕
 
@@ -109,7 +118,7 @@ Lume 原生接入夸克网盘，不需要额外部署 WebDAV 或中转服务。�
 
 在线自动匹配和本地文件都接上，样式也能按习惯细调。
 
-- **自动匹配与搜索：** 自动匹配在线弹幕，也可以在播放器内直接搜索。
+- **自动匹配与搜索：** 自动匹配在线弹幕并给出帧率提示，也可以在播放器内直接搜索。
 - **本地弹幕：** 支持加载本地 XML / JSON 弹幕文件，本地文件只在本机读取。
 - **多弹幕源：** 最多可添加 5 个弹幕 API 源，支持单独启用、编辑和删除。
 - **样式设置：** 行数限制、字号、行间距、彩色、粗体、顶部边距和防重叠都可以调。
@@ -129,6 +138,7 @@ Lume 原生接入夸克网盘，不需要额外部署 WebDAV 或中转服务。�
 
 - **两套底部布局：** 新版布局把进度条放在上方、播放与快捷按钮排在下方；PiliPlus 布局把播放键与时间放在左下角、进度条放在上方。
 - **默认渐变与固定面板：** 默认主题采用应用图标同款渐变配色，播放器侧边面板固定右侧，不会误拖动。
+- **缓存上限：** 可设置最大缓存上限，超过后按最久未使用顺序自动清理旧缓存，字幕备份和播放记录等不会被清理。
 - **媒体徽章包：** 内置 CatTV 徽章规则与 350+ 徽章资源，覆盖分辨率、编解码、HDR、音频、声道、字幕等；支持 HTTPS 徽章包导入与切换。
 - **MPV 配置接管：** 可按分组决定由 Lume 应用选项，或交给 `mpv.conf` 接管渲染器、硬解、HDR、滤镜等配置。
 - **平板与日志：** 平板端提供左侧导航栏、双窗格文件夹视图；调试日志默认暂停记录，支持按级别和关键词筛选、分享与导出。
